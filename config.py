@@ -5,7 +5,7 @@ import os
 
 id_pattern = re.compile(r'^.\d+$')
 
-API_ID = 10811400  
+API_ID =   
 API_HASH = os.environ.get("API_HASH", "")
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
 ADMIN = [6286894502]
